@@ -1,0 +1,5 @@
+persist.vendor.mtk.volte.enable=1
+persist.vendor.mtk.vonr.enable=1
+persist.radio.is_vonr_enabled_0=true
+persist.radio.is_vonr_enabled_1=true
+persist.dbg.volte_avail_ovr=1

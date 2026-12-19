@@ -1,0 +1,6 @@
+*.keystore
+*.jks
+dist/
+lsposed-module/build/
+*_unsigned.apk
+*.idsig

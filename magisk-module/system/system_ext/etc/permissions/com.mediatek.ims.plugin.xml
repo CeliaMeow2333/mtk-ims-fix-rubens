@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <library
+        name="com.mediatek.ims.plugin"
+        file="/system_ext/framework/mediatek-ims-extension-plugin.jar"
+        dependency="mediatek-telephony-base:mediatek-telephony-common:mediatek-framework:mediatek-common:mediatek-ims-base:mediatek-ims-common:mediatek-telecom-common"
+    />
+</permissions>
